@@ -1,0 +1,5 @@
+Summary:
+- Processed 18,617 INSERT statements
+- Scanned 186,060,969 URLs
+- Found 5,957,505 document URLs (3.20% of total URLs)
+Complete!
